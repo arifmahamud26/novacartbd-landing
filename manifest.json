@@ -1,0 +1,8 @@
+{
+    "name": "NovaCartBd",
+    "short_name": "NovaCart",
+    "start_url": "/",
+    "display": "standalone",
+    "theme_color": "#FF6B00",
+    "background_color": "#ffffff"
+}
